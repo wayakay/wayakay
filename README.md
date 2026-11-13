@@ -31,3 +31,10 @@ WordPress | Elementor | WooCommerce | Dokan | Astra | CSS
 ## Contact
 Open to WordPress website design opportunities and freelance projects.
 
+## Hire Me
+
+Find my WordPress website design service on Fiverr:
+
+[Hire me on Fiverr](https://www.fiverr.com/s/EmrpXQD)
+
+
