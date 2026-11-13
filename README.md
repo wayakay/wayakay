@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hello, I'm a WordPress Website Designer 👋
 
-<!--
-**wayakay/wayakay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a WordPress website designer focused on building responsive, user-friendly websites and e-commerce platforms.
 
-Here are some ideas to get you started:
+## My Skills
+- WordPress Website Design
+- Elementor & ElementsKit
+- WooCommerce Store Setup
+- Dokan Multi-Vendor Marketplace
+- Astra & Hello Elementor Themes
+- Responsive Website Design
+- Plugin Installation and Configuration
+- Basic CSS Customisation
+- Website Testing and Troubleshooting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### Crestfield University
+A fictional university website concept built with WordPress and Elementor.
+
+[View Repository](https://github.com/wayakay/crestfield-university) | [Watch Website Demo](https://youtu.be/SuSC0eBPgNo)
+
+### Buyora
+A multi-vendor marketplace prototype built with WordPress, WooCommerce and Dokan.
+
+[View Repository](https://github.com/wayakay/buyora) | [Watch Website Demo](https://youtu.be/4BLYKIQPbe0)
+
+## Technologies
+WordPress | Elementor | WooCommerce | Dokan | Astra | CSS
+
+## Contact
+Open to WordPress website design opportunities and freelance projects.
+
