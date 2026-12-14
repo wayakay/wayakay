@@ -1,40 +1,15 @@
-# Hello, I'm a WordPress Website Designer 👋
+### Hi, I'm Wayak 👋 — SOC Analyst & Elementor Web Designer
 
-I'm a WordPress website designer focused on building responsive, user-friendly websites and e-commerce platforms.
+I bridge **front-end web architecture** with **defensive security engineering**—building fast, responsive WordPress/Elementor experiences while engineering automated threat detection, enrichment, and SOAR containment pipelines.
 
-## My Skills
-- WordPress Website Design
-- Elementor & ElementsKit
-- WooCommerce Store Setup
-- Dokan Multi-Vendor Marketplace
-- Astra & Hello Elementor Themes
-- Responsive Website Design
-- Plugin Installation and Configuration
-- Basic CSS Customisation
-- Website Testing and Troubleshooting
+---
 
-## Featured Projects
+### 🛡️ Defensive Security & SOC Engineering
+- **SIEM & Telemetry:** Wazuh 4.x, Microsoft Sysmon (`Event ID 1`, `3`, `11`), Real-Time File Integrity Monitoring (`FIM`)
+- **Detection & Simulation:** Custom XML rules mapped to **MITRE ATT&CK** (`T1059.001`), **Atomic Red Team** adversary emulation
+- **Threat Intel & SOAR:** Automated **VirusTotal API v3** enrichment & custom **C# Active Response** containment (`remove-threat.exe`)
+- **Featured Lab:** [wazuh-sysmon-virustotal-soar-lab](https://github.com/wayakay/wazuh-sysmon-virustotal-soar-lab) *(12-second automated malware containment)*
 
-### Crestfield University
-A fictional university website concept built with WordPress and Elementor.
-
-[View Repository](https://github.com/wayakay/crestfield-university) | [Watch Website Demo](https://youtu.be/SuSC0eBPgNo)
-
-### Buyora
-A multi-vendor marketplace prototype built with WordPress, WooCommerce and Dokan.
-
-[View Repository](https://github.com/wayakay/buyora) | [Watch Website Demo](https://youtu.be/4BLYKIQPbe0)
-
-## Technologies
-WordPress | Elementor | WooCommerce | Dokan | Astra | CSS
-
-## Contact
-Open to WordPress website design opportunities and freelance projects.
-
-## Hire Me
-
-Find my WordPress website design service on Fiverr:
-
-[Hire me on Fiverr](https://www.fiverr.com/s/EmrpXQD)
-
-
+### 🎨 Web Design & WordPress Development
+- **Design & Page Builders:** Elementor Pro, WordPress, Responsive UI/UX, Landing Page Optimization
+- **Technical & Security Hygiene:** Custom CSS/HTML, Performance Tuning, Hardened WordPress Deployments
